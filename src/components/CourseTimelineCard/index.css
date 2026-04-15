@@ -1,0 +1,61 @@
+/* Write your CSS here */
+
+.CourseTimelineCard-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  background-color: #ffffff;
+  background-size: cover;
+  height: 100%;
+  flex-wrap: wrap;
+}
+
+.card-heading {
+  font-family: 'Roboto';
+  text-align: center;
+  font-size: 20px;
+  color: #171f46;
+  font-weight: bold;
+  font-style: italic;
+}
+
+.card-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: none;
+}
+
+.duretion {
+  font-family: 'Roboto';
+  text-align: center;
+  font-size: 10px;
+  color: #171f46;
+  font-weight: bold;
+  font-style: none;
+}
+
+.description {
+  font-family: monospace;
+  text-align: center;
+  font-size: 10px;
+  color: #1e293b;
+  font-weight: bold;
+  font-style: none;
+}
+
+.tag-name {
+  background-color: rgb(110, 209, 244);
+  background-size: cover;
+  height: 30px;
+  width: 100px;
+  font-family: 'Roboto';
+  text-align: center;
+  font-size: 10px;
+  color: #171f46;
+  font-weight: bold;
+  font-style: none;
+  border-radius: 9px;
+  border: none;
+  flex-wrap: wrap;
+}
